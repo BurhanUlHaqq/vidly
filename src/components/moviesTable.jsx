@@ -5,8 +5,13 @@ import { Link } from "react-router-dom";
 
 class MoviesTable extends Component {
   columns = [
-    // { path: "title", label: "Title" },
-    { key: "title-link", label:'Title', content: (movie) => <Link to={"/movie/" + movie._id} >{movie.title}</Link> },
+    {
+      path: "title",
+      label: "Title",
+      content: (movie) => (
+        <Link to={`/movies/${movie._id}`}>{movie.title}</Link>
+      ),
+    },
     { path: "genre.name", label: "Genre" },
     { path: "numberInStock", label: "Stock" },
     { path: "dailyRentalRate", label: "Rate" },

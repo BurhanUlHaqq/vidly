@@ -15,8 +15,8 @@ class App extends Component {
         <Navbar />
         <main className="container">
           <Switch>
-            <Route path="/movies" component={Movies} />
-            <Route path="/movie/:id" component={Movie} />
+            <Route path="/movies/:id" component={Movie} />
+            <Route path="/movies" component={Movies} />            
             <Route path="/customers" component={Customers} />
             <Route path="/rentals" component={Rentals} />
             <Route path="/404" component={Page404} />
